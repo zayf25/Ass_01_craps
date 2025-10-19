@@ -57,7 +57,7 @@ public class Ass_01_Craps {
                 playAgain = false;
                 System.out.println("Thanks for playing!");
             }
-        }
+        };
 
         input.close();
     }
